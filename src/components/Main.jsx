@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import PlaylistCard from "./PlaylistCard";
-import TrackList from "./TrackList";
+import TrackList from "./Tracklist";
 import SearchBar from "./SearchBar";
 import CategoryCarousel from "./CategoryCarousel";
 import { playlists, tracks, categories } from "../data/database";
